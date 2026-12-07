@@ -1,0 +1,6 @@
+{
+  "name": "Anuario Digital Colegio La Florida 2026",
+  "description": "Portal interactivo y elegante para explorar recuerdos, alumnos, colaboradores y videos del Anuario 2026 del Colegio La Florida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
