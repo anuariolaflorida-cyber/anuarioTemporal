@@ -1,0 +1,66 @@
+Sección,Grupo / Subcarpeta,Tipo de Registro,Identificación,URL Directa Foto,id,NOMBRE,APELLIDO,MATERIA
+PRIMARIA,6B,Profesor,PROF1,https://lh3.googleusercontent.com/d/1FUdlIv0ARTJLrWaMWfrjiezp-UDbq5G0,1FUdlIv0ARTJLrWaMWfrjiezp-UDbq5G0,Sheny Patricia,Quiroa Díaz,Español
+PRIMARIA,6B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1PnklOAJV5xa6pkSDRC8_vl3ahKwgWhaY,1PnklOAJV5xa6pkSDRC8_vl3ahKwgWhaY,Adriana,Sánchez López,Inglés
+PRIMARIA,6C,Profesor,PROF2,https://lh3.googleusercontent.com/d/1uZHe2cqEv7_HgLBV2cVYPk8kCx1uWX4h,1uZHe2cqEv7_HgLBV2cVYPk8kCx1uWX4h,María,Valenzuela Novi,Inglés
+PRIMARIA,6C,Profesor,PROF1,https://lh3.googleusercontent.com/d/1uzw0nxfAuSsEHl_5mu_rlEzyun2nVL5r,1uzw0nxfAuSsEHl_5mu_rlEzyun2nVL5r,Laura,Muñoz Aguilar,Español
+PRIMARIA,4B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1BQvZqgQIENWase387ZOlWZDGOuN8qfwj,1BQvZqgQIENWase387ZOlWZDGOuN8qfwj,Augusto,Hernández Frontan,Inglés
+PRIMARIA,4B,Profesor,PROF1,https://lh3.googleusercontent.com/d/1PQ9fZy4Lw8RyQjeK71C1kRMyFFHqEM2H,1PQ9fZy4Lw8RyQjeK71C1kRMyFFHqEM2H,Lourdes,Cruz Jiménez,Español
+PRIMARIA,5C,Profesor,PROF1,https://lh3.googleusercontent.com/d/12OJaVmTUY2Lx4MKesp8PInT3jYoiBk_J,12OJaVmTUY2Lx4MKesp8PInT3jYoiBk_J,Laura,Muñoz Aguilar,Español
+PRIMARIA,5C,Profesor,PROF2,https://lh3.googleusercontent.com/d/1jLt4zsltxZgTc_B8iIB-DdqNX9jqIOTj,1jLt4zsltxZgTc_B8iIB-DdqNX9jqIOTj,María,Valenzuela Novi,Inglés
+PRIMARIA,6A,Profesor,PROF1,https://lh3.googleusercontent.com/d/11dSZadKObN8vFYcFzM8nRHF9kN1WYKFl,11dSZadKObN8vFYcFzM8nRHF9kN1WYKFl,Sheny Patricia,Quiroa Díaz,Español
+PRIMARIA,6A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1T5n9askYIqMYfQyJbm0CzzXpfb6D8bjX,1T5n9askYIqMYfQyJbm0CzzXpfb6D8bjX,Adriana,Sánchez López,Inglés
+PRIMARIA,5B,Profesor,PROF1,https://lh3.googleusercontent.com/d/1IJI7RcyIgTmN3U1ttRod9iSnsA4-NS_B,1IJI7RcyIgTmN3U1ttRod9iSnsA4-NS_B,Sandra Carolina,Roldan Santa María,Español
+PRIMARIA,5B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1zcQzULl7Tnp2AW-G8ITgVK-Oq-msE-T1,1zcQzULl7Tnp2AW-G8ITgVK-Oq-msE-T1,Andrea,Badallo Hernández,Inglés
+PRIMARIA,5A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1P2dgcPNDyONJrrhm6UFeOEhYZMxeFiIH,1P2dgcPNDyONJrrhm6UFeOEhYZMxeFiIH,Andrea,Badallo Hernández,Inglés
+PRIMARIA,5A,Profesor,PROF1,https://lh3.googleusercontent.com/d/1vn4dmZZX5RvtjsIFGZoL_4CzddSWHUjq,1vn4dmZZX5RvtjsIFGZoL_4CzddSWHUjq,Sandra Carolina,Roldan Santa María,Español
+PRIMARIA,4A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1BNf-Jia_eL-SchunEfThjK8zY6uj7kPg,1BNf-Jia_eL-SchunEfThjK8zY6uj7kPg,Lourdes,Cruz Jiménez,Español
+PRIMARIA,4A,Profesor,PROF1,https://lh3.googleusercontent.com/d/1nOmWA-dQyJE0pX7XxaQQyyi1Lc0ZToP2,1nOmWA-dQyJE0pX7XxaQQyyi1Lc0ZToP2,Augusto,Hernández Frontan,Inglés
+PRIMARIA,3C,Profesor,PROF2,https://lh3.googleusercontent.com/d/12bZfC9S6I-o3smQYWhcH6HJtsfH85Mp4,12bZfC9S6I-o3smQYWhcH6HJtsfH85Mp4,Luciana Fernanda,Herrera Camacho,Inglés
+PRIMARIA,3C,Profesor,PROF1,https://lh3.googleusercontent.com/d/1KawkkFTJWxfFzaa_Xm_POxts7sMiTB7S,1KawkkFTJWxfFzaa_Xm_POxts7sMiTB7S,Barbara,González Jasso,Español
+PRIMARIA,3A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1CwflQLKgbMKpI_7uFOsog9vpePr5d5a5,1CwflQLKgbMKpI_7uFOsog9vpePr5d5a5,María del Consuelo,Amaro Martagón,Inglés
+PRIMARIA,3A,Profesor,PROF1,https://lh3.googleusercontent.com/d/1RnEioeiHvrP31qo8FY66DdhadrXW0Tjp,1RnEioeiHvrP31qo8FY66DdhadrXW0Tjp,Christian Daniel,Osnaya Hernández,Español
+PRIMARIA,3B,Profesor,PROF1,https://lh3.googleusercontent.com/d/1OpMeI0zz7lqAk843NL_7nENtAn-eH347,1OpMeI0zz7lqAk843NL_7nENtAn-eH347,Christian Daniel,Osnaya Hernández,Español
+PRIMARIA,3B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1YazipDXDy9L_vQB_CblgPurS_MP5ycnn,1YazipDXDy9L_vQB_CblgPurS_MP5ycnn,María del Consuelo,Amaro Martagón,Inglés
+PRIMARIA,2B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1YXJlSlNE_7ibUFNr8ZtMYQxSf1mkfekI,1YXJlSlNE_7ibUFNr8ZtMYQxSf1mkfekI,Pamela Irene,Romero Hurtado,Inglés
+PRIMARIA,2B,Profesor,PROF1,https://lh3.googleusercontent.com/d/1unUPNNji5LFhZecbp98NTyIhqJ5d_lsp,1unUPNNji5LFhZecbp98NTyIhqJ5d_lsp,Angélica,Gutiérrez Martínez,Español
+PRIMARIA,2C,Profesor,PROF1,https://lh3.googleusercontent.com/d/1EY1G7mS9Xclndq6dednS-TZvZtWhIEdf,1EY1G7mS9Xclndq6dednS-TZvZtWhIEdf,Barbara,González Jasso,Español
+PRIMARIA,2C,Profesor,PROF2,https://lh3.googleusercontent.com/d/1FMAk_GHy-KYUE0R63cRlTiHzLgeygLPg,1FMAk_GHy-KYUE0R63cRlTiHzLgeygLPg,Luciana Fernanda,Herrera Camacho,Inglés
+PRIMARIA,1C,Profesor,PROF2,https://lh3.googleusercontent.com/d/1Aibb5o_YPiLJmt8TRH3lEnVeksVcFSPZ,1Aibb5o_YPiLJmt8TRH3lEnVeksVcFSPZ,Estibaliz,Laresgoiti Melo,Inglés
+PRIMARIA,1C,Profesor,PROF1,https://lh3.googleusercontent.com/d/1GygFaeE1a_w2tQXfMsTo-PIu8ayuA-3G,1GygFaeE1a_w2tQXfMsTo-PIu8ayuA-3G,Daniela,Suárez Ortiz,Español
+PRIMARIA,1B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1X_bkKEyXiC3y3mn3XIpTj5DSCa5rHyKb,1X_bkKEyXiC3y3mn3XIpTj5DSCa5rHyKb,María Guadalupe,Romo Herrera,Inglés
+PRIMARIA,1B,Profesor,PROF1,https://lh3.googleusercontent.com/d/1w88S4Yqt4bnxjxJH5Na4Ua4goHBy6qd5,1w88S4Yqt4bnxjxJH5Na4Ua4goHBy6qd5,Martha Verónica,García Romo,Español
+PRIMARIA,2A,Profesor,PROF2,https://lh3.googleusercontent.com/d/13Rgm3IIZ1Vl1rFZ5W1nlYl-7vyF6OIQy,13Rgm3IIZ1Vl1rFZ5W1nlYl-7vyF6OIQy,Pamela Irene,Romero Hurtado,Inglés
+PRIMARIA,2A,Profesor,PROF1,https://lh3.googleusercontent.com/d/1VQ5ITPe05nV_uqqjYPWrwJgQkOEjRQLh,1VQ5ITPe05nV_uqqjYPWrwJgQkOEjRQLh,Angélica,Gutiérrez Martínez,Español
+PRIMARIA,1A,Profesor,PROF2,https://lh3.googleusercontent.com/d/11_yaEO9agzLITYL0VRtTwM7k-2vShaNR,11_yaEO9agzLITYL0VRtTwM7k-2vShaNR,María Guadalupe,Romo Herrera,Inglés
+PRIMARIA,1A,Profesor,PROF1,https://lh3.googleusercontent.com/d/1AjFITRc85CH_Zdb-rLv1I7N9WBzZWh7j,1AjFITRc85CH_Zdb-rLv1I7N9WBzZWh7j,Martha Verónica,García Romo,Español
+PREPARATORIA,6B,Profesor,PROF2,https://lh3.googleusercontent.com/d/14t1i28QFsA7uIUmNrHERga6Wm7PaBVE6,14t1i28QFsA7uIUmNrHERga6Wm7PaBVE6,Verónica,Hernández Casanova,Titular
+PREPARATORIA,6A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1pdAc5a-59hQA69QK6Y11bRYBzsWgyg60,1pdAc5a-59hQA69QK6Y11bRYBzsWgyg60,Verónica,Hernández Casanova,Titular
+PREPARATORIA,5B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1sN0RLstNOlavU9VhxEdvkT5tnq6nSBHJ,1sN0RLstNOlavU9VhxEdvkT5tnq6nSBHJ,María del Carmen,Almeida Minjares,Titular
+PREPARATORIA,4B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1LctYny-8kpph_QqBYnk9Gp_gHY9AqQY7,1LctYny-8kpph_QqBYnk9Gp_gHY9AqQY7,Claudia,García Gutiérrez,Titular
+PREPARATORIA,5A,Profesor,PROF2,https://lh3.googleusercontent.com/d/19C6GgzrHQ7BgkZlJO-zK1BVpe9DU0OpL,19C6GgzrHQ7BgkZlJO-zK1BVpe9DU0OpL,María del Carmen,Almeida Minjares,Titular
+PREPARATORIA,4A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1gT_VXk99KQJzTHwUt4dljRB2f05hCdDo,1gT_VXk99KQJzTHwUt4dljRB2f05hCdDo,Claudia,García Gutiérrez,Titular
+SECUNDARIA,3C,Profesor,PROF2,https://lh3.googleusercontent.com/d/1M5QlR5DGPYvqgUZyxTBNUx_wgeAe2kq3,1M5QlR5DGPYvqgUZyxTBNUx_wgeAe2kq3,Alejandra,Bonnabel Martínez,Titular
+SECUNDARIA,3A,Profesor,PROF2,https://lh3.googleusercontent.com/d/19ET6D0KqMzpK10aKkf9wgNwecNGSRrjD,19ET6D0KqMzpK10aKkf9wgNwecNGSRrjD,Alejandra,Bonnabel Martínez,Titular
+SECUNDARIA,2C,Profesor,PROF2,https://lh3.googleusercontent.com/d/1Tpbao70uH9mE7IInT_JQn_LHCV648vs1,1Tpbao70uH9mE7IInT_JQn_LHCV648vs1,Gabriela,Argudín Bejarano,Titular
+SECUNDARIA,3B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1GxnksErh2HbNsLEK5eMyIVL29ilPTgmh,1GxnksErh2HbNsLEK5eMyIVL29ilPTgmh,Alejandra,Bonnabel Martínez,Titular
+SECUNDARIA,2B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1YBLco5HVUnqPAu83TKDIFPTwxKtbsTP0,1YBLco5HVUnqPAu83TKDIFPTwxKtbsTP0,Gabriela,Argudín Bejarano,Titular
+SECUNDARIA,1B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1HwHQJl0aA41bEzGDkesdPZnuIwf_1_5q,1HwHQJl0aA41bEzGDkesdPZnuIwf_1_5q,Irma Nancy,Bolaños Robles,Titular
+SECUNDARIA,1C,Profesor,PROF2,https://lh3.googleusercontent.com/d/1jwFcfkF1kkIPKRfUxCOldm_PSN6Skbwr,1jwFcfkF1kkIPKRfUxCOldm_PSN6Skbwr,Irma Nancy,Bolaños Robles,Titular
+SECUNDARIA,2A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1GaBfEWHRACMCZdW1Vh7Z2fy8UbSE5gPB,1GaBfEWHRACMCZdW1Vh7Z2fy8UbSE5gPB,Gabriela,Argudín Bejarano,Titular
+SECUNDARIA,1A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1mQc5PMCnch3AQb8Kv8A9Hz22Cq7fctuW,1mQc5PMCnch3AQb8Kv8A9Hz22Cq7fctuW,Irma Nancy,Bolaños Robles,Titular
+PREESCOLAR,3A,Profesor,PROF1,https://lh3.googleusercontent.com/d/1OiNj4jssg2jP90BDRc45lYY1nO7dK2qz,1OiNj4jssg2jP90BDRc45lYY1nO7dK2qz,Karina,Lozano Ramírez,Español
+PREESCOLAR,3A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1a4aoQkES5atUFB1IXZ4NCa8f_BIEpPIF,1a4aoQkES5atUFB1IXZ4NCa8f_BIEpPIF,María del Rocío,Olagaray Sobrado,Inglés
+PREESCOLAR,2B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1aS-PPip_iKUZzgittzk-i_jIgUkRJd7v,1aS-PPip_iKUZzgittzk-i_jIgUkRJd7v,María Karina,Castillo Praz,Inglés
+PREESCOLAR,2B,Profesor,PROF1,https://lh3.googleusercontent.com/d/1qd8GKD179sTa4H78EMN6ngrbdfsUCvCy,1qd8GKD179sTa4H78EMN6ngrbdfsUCvCy,Cecilia,Villalobos Tagle,Español
+PREESCOLAR,3B,Profesor,PROF1,https://lh3.googleusercontent.com/d/13uWvLbpDT2DywBTWb5V3BITigwUjRV67,13uWvLbpDT2DywBTWb5V3BITigwUjRV67,Karina,Lozano Ramírez,Español
+PREESCOLAR,3B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1S_aDZlTvQErtJZV9EYzsMTTc33hyJmJl,1S_aDZlTvQErtJZV9EYzsMTTc33hyJmJl,María del Rocío,Olagaray Sobrado,Inglés
+PREESCOLAR,1B,Profesor,PROF1,https://lh3.googleusercontent.com/d/1EwXIv-45RWprKj4nuN7VHIj8HC3D5o6u,1EwXIv-45RWprKj4nuN7VHIj8HC3D5o6u,Cintia Faviola,Sánchez Salazar,Español
+PREESCOLAR,1B,Profesor,PROF3,https://lh3.googleusercontent.com/d/1LCbP1FjsKbpmi0NIuceFGtcEDuw6zz0g,1LCbP1FjsKbpmi0NIuceFGtcEDuw6zz0g,Ivonne Paulina,Franco Gómez,Asistente
+PREESCOLAR,1B,Profesor,PROF2,https://lh3.googleusercontent.com/d/1OZ4uB2OnktoJ7ckTbDgJghsb_ow3iyv6,1OZ4uB2OnktoJ7ckTbDgJghsb_ow3iyv6,Natalia,Contreras Peña,Inglés
+PREESCOLAR,2A,Profesor,PROF1,https://lh3.googleusercontent.com/d/1D9E5bZLpgx053qoJ07F0dMV8sqXPYfC3,1D9E5bZLpgx053qoJ07F0dMV8sqXPYfC3,Cecilia,Villalobos Tagle,Español
+PREESCOLAR,2A,Profesor,PROF2,https://lh3.googleusercontent.com/d/1INJmENetUJ7rMjFHCOSeq1QrGqdkPHiI,1INJmENetUJ7rMjFHCOSeq1QrGqdkPHiI,María Karina,Castillo Praz,Inglés
+PREESCOLAR,1A,Profesor,PROF2,https://lh3.googleusercontent.com/d/189eNzNv-5rjOqxL9ZpuUMPWV_nSmfmrm,189eNzNv-5rjOqxL9ZpuUMPWV_nSmfmrm,Natalia,Contreras Peña,Inglés
+PREESCOLAR,1A,Profesor,PROF3,https://lh3.googleusercontent.com/d/1Sl-manW-W3nbTHnZ8vrrLId90sYYV0h-,1Sl-manW-W3nbTHnZ8vrrLId90sYYV0h-,Elisa Mariana Lucrecia,Quiroz Bustamante,Asistente
+PREESCOLAR,1A,Profesor,PROF1,https://lh3.googleusercontent.com/d/1_AYvgmHvnBG2KrFMQ6q2Cij_-TVDmjYj,1_AYvgmHvnBG2KrFMQ6q2Cij_-TVDmjYj,Cintia Faviola,Sánchez Salazar,Español
+PREESCOLAR,0M,Profesor,PROF2,https://lh3.googleusercontent.com/d/1kXyMUybLamwPwwuB7mSuPmIUiv9xQDt4,1kXyMUybLamwPwwuB7mSuPmIUiv9xQDt4,Thalía,Ayala Alvarado,Asistente
+PREESCOLAR,0M,Profesor,PROF1,https://lh3.googleusercontent.com/d/1ySL-DBQI3QXnGliCeRhxe2NVmEpJfyo6,1ySL-DBQI3QXnGliCeRhxe2NVmEpJfyo6,Ana Paula,Meneses Cuapio,Español/Inglés
